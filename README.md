@@ -39,5 +39,4 @@ url_tracer/
 ├── tracer.py          # Main script
 ├── README.md          # Project documentation
 └── requirements.txt   # Dependencies
-📜 License
-This project is licensed under the MIT License.
+
